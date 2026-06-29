@@ -1,0 +1,6 @@
+{
+  "name": "SmartLeave AI",
+  "description": "An AI-powered Enterprise Leave Management System with intelligent agent assistant, automated form filling, manager insights, risk detection, and HR policy Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

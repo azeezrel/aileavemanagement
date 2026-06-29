@@ -1,0 +1,147 @@
+{
+  "employees": [
+    {
+      "id": "emp-1",
+      "name": "Alice Vance",
+      "email": "alice.vance@company.com",
+      "department": "HR",
+      "role": "HR",
+      "title": "HR Director",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "leaveBalances": {
+        "Annual": 20,
+        "Sick": 10,
+        "Parental": 28
+      }
+    },
+    {
+      "id": "emp-2",
+      "name": "Bob Sterling",
+      "email": "bob.sterling@company.com",
+      "department": "DevOps",
+      "role": "Manager",
+      "title": "DevOps Team Lead",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "leaveBalances": {
+        "Annual": 15,
+        "Sick": 8,
+        "Parental": 28
+      }
+    },
+    {
+      "id": "emp-3",
+      "name": "Charlie Green",
+      "email": "charlie.green@company.com",
+      "department": "DevOps",
+      "role": "Employee",
+      "title": "DevOps Engineer",
+      "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150",
+      "leaveBalances": {
+        "Annual": 18,
+        "Sick": 10,
+        "Parental": 28
+      }
+    },
+    {
+      "id": "emp-4",
+      "name": "David Miller",
+      "email": "david.miller@company.com",
+      "department": "Engineering",
+      "role": "Employee",
+      "title": "Frontend Developer",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "leaveBalances": {
+        "Annual": 12,
+        "Sick": 9,
+        "Parental": 28
+      }
+    },
+    {
+      "id": "emp-5",
+      "name": "Emma Watson",
+      "email": "emma.watson@company.com",
+      "department": "Engineering",
+      "role": "Employee",
+      "title": "UI Designer",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "leaveBalances": {
+        "Annual": 14,
+        "Sick": 10,
+        "Parental": 28
+      }
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "req-1",
+      "employeeId": "emp-5",
+      "employeeName": "Emma Watson",
+      "department": "Engineering",
+      "leaveType": "Annual",
+      "startDate": "2026-07-06",
+      "endDate": "2026-07-10",
+      "reason": "Family road trip over the summer",
+      "status": "Approved",
+      "managerComments": "Approved, enjoy your summer trip! Make sure your handovers are complete.",
+      "createdAt": "2026-06-15T14:30:00Z",
+      "daysRequested": 5,
+      "riskAnalysis": {
+        "conflictRisk": "Low",
+        "blackoutCheck": "No conflicts",
+        "coverageCheck": "Engineering department has 100% remaining coverage (David is active).",
+        "recommendation": "Approve"
+      },
+      "managerSummary": "Emma has 19 days remaining. No overlapping leaves. Low risk."
+    },
+    {
+      "id": "req-2",
+      "employeeId": "emp-4",
+      "employeeName": "David Miller",
+      "department": "Engineering",
+      "leaveType": "Annual",
+      "startDate": "2026-08-11",
+      "endDate": "2026-08-14",
+      "reason": "Summer relaxation",
+      "status": "Pending",
+      "managerComments": "",
+      "createdAt": "2026-06-25T11:20:00Z",
+      "daysRequested": 4,
+      "riskAnalysis": {
+        "conflictRisk": "Low",
+        "blackoutCheck": "No blackout weeks in August.",
+        "coverageCheck": "Emma is active. Engineering has 50% coverage, which fits the policy guidelines.",
+        "recommendation": "Highly Recommended. Note that August 10th is a Public Holiday (Summer Holiday), so Charlie gets a 9-day break (August 8th to August 16th) while only spending 4 days of Annual Leave balance!"
+      },
+      "managerSummary": "David requests 4 days. Leverages the August 10 public holiday. Engineering coverage is fine. Highly recommended."
+    }
+  ],
+  "holidays": [
+    { "id": "hol-1", "name": "New Year's Day", "date": "2026-01-01", "type": "public" },
+    { "id": "hol-2", "name": "Good Friday", "date": "2026-04-03", "type": "public" },
+    { "id": "hol-3", "name": "Easter Monday", "date": "2026-04-06", "type": "public" },
+    { "id": "hol-4", "name": "Memorial Day", "date": "2026-05-25", "type": "public" },
+    { "id": "hol-5", "name": "Independence Day (Observed)", "date": "2026-07-03", "type": "public" },
+    { "id": "hol-6", "name": "Summer Holiday", "date": "2026-08-10", "type": "public" },
+    { "id": "hol-7", "name": "Labor Day", "date": "2026-09-07", "type": "public" },
+    { "id": "hol-8", "name": "Thanksgiving Day", "date": "2026-11-26", "type": "public" },
+    { "id": "hol-9", "name": "Christmas Day", "date": "2026-12-25", "type": "public" },
+    { "id": "hol-10", "name": "Q3 Launch Blackout", "date": "2026-09-25", "type": "blackout", "endDate": "2026-09-30" },
+    { "id": "hol-11", "name": "End of Year Freeze Blackout", "date": "2026-12-15", "type": "blackout", "endDate": "2026-12-31" }
+  ],
+  "notifications": [
+    {
+      "id": "not-1",
+      "employeeId": "emp-4",
+      "message": "Your leave request for August 11 - 14 has been submitted and is pending review by Bob Sterling.",
+      "read": false,
+      "createdAt": "2026-06-25T11:20:00Z"
+    },
+    {
+      "id": "not-2",
+      "employeeId": "emp-5",
+      "message": "Your leave request for July 6 - 10 has been APPROVED by Bob Sterling.",
+      "read": true,
+      "createdAt": "2026-06-16T09:15:00Z"
+    }
+  ]
+}
